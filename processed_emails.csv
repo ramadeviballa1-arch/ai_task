@@ -1,0 +1,381 @@
+sender,subject,body,sent_date,priority,sentiment,sentiment_score,extracted_phones,extracted_emails,product_ref,draft_reply
+diana@client.co,Support needed for login issue,"Hi team, I am unable to log into my account since yesterday. Could you please help me resolve this issue?",2025-08-26 15:58:09,Urgent,Positive,0.8519,,,account,"Hi Diana,
+
+Thanks for reaching out — and thanks for your message!
+
+I've marked this as urgent and will prioritize it right away.
+
+I see this is about account. I'll include details related to account in my response.
+
+We will investigate the issue described below:
+
+""Hi team, I am unable to log into my account since yesterday. Could you please help me resolve this issue?""
+
+
+
+Could you please share a contact number or an alternate email (if available) so we can reach out if needed?
+
+If you can share any relevant screenshots, error messages, or steps to reproduce the problem, that would help us resolve the issue faster.
+
+Best regards,
+Support Team"
+alice@example.com,General query about subscription,"Our servers are down, and we need immediate support. This is highly critical.",2025-08-26 02:58:09,Urgent,Neutral,0.0276,,,subscription,"Hi Alice,
+
+Thanks for contacting us.
+
+I've marked this as urgent and will prioritize it right away.
+
+I see this is about subscription. I'll include details related to subscription in my response.
+
+We will investigate the issue described below:
+
+""Our servers are down, and we need immediate support. This is highly critical.""
+
+
+
+Could you please share a contact number or an alternate email (if available) so we can reach out if needed?
+
+If you can share any relevant screenshots, error messages, or steps to reproduce the problem, that would help us resolve the issue faster.
+
+Best regards,
+Support Team"
+diana@client.co,General query about subscription,"Hi team, I am unable to log into my account since yesterday. Could you please help me resolve this issue?",2025-08-25 00:58:09,Urgent,Positive,0.765,,,subscription,"Hi Diana,
+
+Thanks for reaching out — and thanks for your message!
+
+I've marked this as urgent and will prioritize it right away.
+
+I see this is about account. I'll include details related to account in my response.
+
+We will investigate the issue described below:
+
+""Hi team, I am unable to log into my account since yesterday. Could you please help me resolve this issue?""
+
+
+
+Could you please share a contact number or an alternate email (if available) so we can reach out if needed?
+
+If you can share any relevant screenshots, error messages, or steps to reproduce the problem, that would help us resolve the issue faster.
+
+Best regards,
+Support Team"
+alice@example.com,Query about product pricing,There is a billing error where I was charged twice. This needs immediate correction.,2025-08-24 13:58:09,Urgent,Negative,-0.5423,,,product,"Hi Alice,
+
+I'm really sorry to hear about this — I understand how frustrating this must be.
+
+I've marked this as urgent and will prioritize it right away.
+
+I see this is about billing. I'll include details related to billing in my response.
+
+We will investigate the issue described below:
+
+""There is a billing error where I was charged twice. This needs immediate correction.""
+
+
+
+Could you please share a contact number or an alternate email (if available) so we can reach out if needed?
+
+If you can share any relevant screenshots, error messages, or steps to reproduce the problem, that would help us resolve the issue faster.
+
+Best regards,
+Support Team"
+eve@startup.io,Query about product pricing,"Our servers are down, and we need immediate support. This is highly critical.",2025-08-22 09:58:09,Urgent,Neutral,0.0276,,,product,"Hi Eve,
+
+Thanks for contacting us.
+
+I've marked this as urgent and will prioritize it right away.
+
+I see this is about product. I'll include details related to product in my response.
+
+We will investigate the issue described below:
+
+""Our servers are down, and we need immediate support. This is highly critical.""
+
+
+
+Could you please share a contact number or an alternate email (if available) so we can reach out if needed?
+
+If you can share any relevant screenshots, error messages, or steps to reproduce the problem, that would help us resolve the issue faster.
+
+Best regards,
+Support Team"
+alice@example.com,Urgent request: system access blocked,"Hi team, I am unable to log into my account since yesterday. Could you please help me resolve this issue?",2025-08-21 21:58:09,Urgent,Positive,0.743,,,account,"Hi Alice,
+
+Thanks for reaching out — and thanks for your message!
+
+I've marked this as urgent and will prioritize it right away.
+
+I see this is about account. I'll include details related to account in my response.
+
+We will investigate the issue described below:
+
+""Hi team, I am unable to log into my account since yesterday. Could you please help me resolve this issue?""
+
+
+
+Could you please share a contact number or an alternate email (if available) so we can reach out if needed?
+
+If you can share any relevant screenshots, error messages, or steps to reproduce the problem, that would help us resolve the issue faster.
+
+Best regards,
+Support Team"
+eve@startup.io,Critical help needed for downtime,"Our servers are down, and we need immediate support. This is highly critical.",2025-08-21 19:58:09,Urgent,Positive,0.1261,,,,"Hi Eve,
+
+Thanks for reaching out — and thanks for your message!
+
+I've marked this as urgent and will prioritize it right away.
+
+
+
+We will investigate the issue described below:
+
+""Our servers are down, and we need immediate support. This is highly critical.""
+
+
+
+Could you please share a contact number or an alternate email (if available) so we can reach out if needed?
+
+If you can share any relevant screenshots, error messages, or steps to reproduce the problem, that would help us resolve the issue faster.
+
+Best regards,
+Support Team"
+diana@client.co,Help required with account verification,There is a billing error where I was charged twice. This needs immediate correction.,2025-08-20 19:58:09,Urgent,Negative,-0.2023,,,billing,"Hi Diana,
+
+I'm really sorry to hear about this — I understand how frustrating this must be.
+
+I've marked this as urgent and will prioritize it right away.
+
+I see this is about billing. I'll include details related to billing in my response.
+
+We will investigate the issue described below:
+
+""There is a billing error where I was charged twice. This needs immediate correction.""
+
+
+
+Could you please share a contact number or an alternate email (if available) so we can reach out if needed?
+
+If you can share any relevant screenshots, error messages, or steps to reproduce the problem, that would help us resolve the issue faster.
+
+Best regards,
+Support Team"
+eve@startup.io,Immediate support needed for billing error,"Hello, I wanted to understand the pricing tiers better. Could you share a detailed breakdown?",2025-08-20 12:58:09,Urgent,Positive,0.6249,,,billing,"Hi Eve,
+
+Thanks for reaching out — and thanks for your message!
+
+I've marked this as urgent and will prioritize it right away.
+
+I see this is about billing. I'll include details related to billing in my response.
+
+We will investigate the issue described below:
+
+""Hello, I wanted to understand the pricing tiers better. Could you share a detailed breakdown?""
+
+
+
+Could you please share a contact number or an alternate email (if available) so we can reach out if needed?
+
+If you can share any relevant screenshots, error messages, or steps to reproduce the problem, that would help us resolve the issue faster.
+
+Best regards,
+Support Team"
+bob@customer.com,Urgent request: system access blocked,"Despite multiple attempts, I cannot reset my password. The reset link doesn’t seem to work.",2025-08-19 13:58:09,Urgent,Negative,-0.0772,,,,"Hi Bob,
+
+I'm really sorry to hear about this — I understand how frustrating this must be.
+
+I've marked this as urgent and will prioritize it right away.
+
+
+
+We will investigate the issue described below:
+
+""Despite multiple attempts, I cannot reset my password. The reset link doesn’t seem to work.""
+
+
+
+Could you please share a contact number or an alternate email (if available) so we can reach out if needed?
+
+If you can share any relevant screenshots, error messages, or steps to reproduce the problem, that would help us resolve the issue faster.
+
+Best regards,
+Support Team"
+alice@example.com,Immediate support needed for billing error,"Despite multiple attempts, I cannot reset my password. The reset link doesn’t seem to work.",2025-08-19 07:58:09,Urgent,Neutral,0.0,,,billing,"Hi Alice,
+
+Thanks for contacting us.
+
+I've marked this as urgent and will prioritize it right away.
+
+I see this is about billing. I'll include details related to billing in my response.
+
+We will investigate the issue described below:
+
+""Despite multiple attempts, I cannot reset my password. The reset link doesn’t seem to work.""
+
+
+
+Could you please share a contact number or an alternate email (if available) so we can reach out if needed?
+
+If you can share any relevant screenshots, error messages, or steps to reproduce the problem, that would help us resolve the issue faster.
+
+Best regards,
+Support Team"
+alice@example.com,Critical help needed for downtime,"Hi team, I am unable to log into my account since yesterday. Could you please help me resolve this issue?",2025-08-18 08:58:09,Urgent,Positive,0.7906,,,account,"Hi Alice,
+
+Thanks for reaching out — and thanks for your message!
+
+I've marked this as urgent and will prioritize it right away.
+
+I see this is about account. I'll include details related to account in my response.
+
+We will investigate the issue described below:
+
+""Hi team, I am unable to log into my account since yesterday. Could you please help me resolve this issue?""
+
+
+
+Could you please share a contact number or an alternate email (if available) so we can reach out if needed?
+
+If you can share any relevant screenshots, error messages, or steps to reproduce the problem, that would help us resolve the issue faster.
+
+Best regards,
+Support Team"
+charlie@partner.org,Help required with account verification,"This is urgent – our system is completely inaccessible, and this is affecting our operations.",2025-08-18 00:58:09,Urgent,Positive,0.5423,,,account,"Hi Charlie,
+
+Thanks for reaching out — and thanks for your message!
+
+I've marked this as urgent and will prioritize it right away.
+
+I see this is about account. I'll include details related to account in my response.
+
+We will investigate the issue described below:
+
+""This is urgent – our system is completely inaccessible, and this is affecting our operations.""
+
+
+
+Could you please share a contact number or an alternate email (if available) so we can reach out if needed?
+
+If you can share any relevant screenshots, error messages, or steps to reproduce the problem, that would help us resolve the issue faster.
+
+Best regards,
+Support Team"
+alice@example.com,General query about subscription,I am facing issues with verifying my account. The verification email never arrived. Can you assist?,2025-08-26 01:58:09,Not urgent,Neutral,0.0,,,subscription,"Hi Alice,
+
+Thanks for contacting us.
+
+I'll look into this and get back to you shortly.
+
+I see this is about account. I'll include details related to account in my response.
+
+We will investigate the issue described below:
+
+""I am facing issues with verifying my account. The verification email never arrived. Can you assist?""
+
+
+
+Could you please share a contact number or an alternate email (if available) so we can reach out if needed?
+
+If you can share any relevant screenshots, error messages, or steps to reproduce the problem, that would help us resolve the issue faster.
+
+Best regards,
+Support Team"
+alice@example.com,Help required with account verification,"Do you support integration with third-party APIs? Specifically, I’m looking for CRM integration options.",2025-08-24 05:58:09,Not urgent,Positive,0.6597,,,account,"Hi Alice,
+
+Thanks for reaching out — and thanks for your message!
+
+I'll look into this and get back to you shortly.
+
+I see this is about API. I'll include details related to API in my response.
+
+We will investigate the issue described below:
+
+""Do you support integration with third-party APIs? Specifically, I’m looking for CRM integration options.""
+
+
+
+Could you please share a contact number or an alternate email (if available) so we can reach out if needed?
+
+If you can share any relevant screenshots, error messages, or steps to reproduce the problem, that would help us resolve the issue faster.
+
+Best regards,
+Support Team"
+diana@client.co,Support needed for login issue,I am facing issues with verifying my account. The verification email never arrived. Can you assist?,2025-08-23 06:58:09,Not urgent,Positive,0.4019,,,account,"Hi Diana,
+
+Thanks for reaching out — and thanks for your message!
+
+I'll look into this and get back to you shortly.
+
+I see this is about account. I'll include details related to account in my response.
+
+We will investigate the issue described below:
+
+""I am facing issues with verifying my account. The verification email never arrived. Can you assist?""
+
+
+
+Could you please share a contact number or an alternate email (if available) so we can reach out if needed?
+
+If you can share any relevant screenshots, error messages, or steps to reproduce the problem, that would help us resolve the issue faster.
+
+Best regards,
+Support Team"
+diana@client.co,Request for refund process clarification,Could you clarify the steps involved in requesting a refund? I submitted one last week but have no update.,2025-08-22 17:58:09,Not urgent,Negative,-0.4215,,,,"Hi Diana,
+
+I'm really sorry to hear about this — I understand how frustrating this must be.
+
+I'll look into this and get back to you shortly.
+
+
+
+We will investigate the issue described below:
+
+""Could you clarify the steps involved in requesting a refund? I submitted one last week but have no update.""
+
+
+
+Could you please share a contact number or an alternate email (if available) so we can reach out if needed?
+
+If you can share any relevant screenshots, error messages, or steps to reproduce the problem, that would help us resolve the issue faster.
+
+Best regards,
+Support Team"
+alice@example.com,Help required with account verification,"Do you support integration with third-party APIs? Specifically, I’m looking for CRM integration options.",2025-08-21 13:58:09,Not urgent,Positive,0.6597,,,account,"Hi Alice,
+
+Thanks for reaching out — and thanks for your message!
+
+I'll look into this and get back to you shortly.
+
+I see this is about API. I'll include details related to API in my response.
+
+We will investigate the issue described below:
+
+""Do you support integration with third-party APIs? Specifically, I’m looking for CRM integration options.""
+
+
+
+Could you please share a contact number or an alternate email (if available) so we can reach out if needed?
+
+If you can share any relevant screenshots, error messages, or steps to reproduce the problem, that would help us resolve the issue faster.
+
+Best regards,
+Support Team"
+eve@startup.io,Help required with account verification,"Do you support integration with third-party APIs? Specifically, I’m looking for CRM integration options.",2025-08-19 00:58:09,Not urgent,Positive,0.6597,,,account,"Hi Eve,
+
+Thanks for reaching out — and thanks for your message!
+
+I'll look into this and get back to you shortly.
+
+I see this is about API. I'll include details related to API in my response.
+
+We will investigate the issue described below:
+
+""Do you support integration with third-party APIs? Specifically, I’m looking for CRM integration options.""
+
+
+
+Could you please share a contact number or an alternate email (if available) so we can reach out if needed?
+
+If you can share any relevant screenshots, error messages, or steps to reproduce the problem, that would help us resolve the issue faster.
+
+Best regards,
+Support Team"
